@@ -1,0 +1,31 @@
+{
+  "configVersion": 1,
+  "autoMode": true,
+  "safeCompatibilityMode": true,
+  "verboseLogging": false,
+  "enableRenderingModule": true,
+  "enableMemoryModule": true,
+  "enableChunksModule": true,
+  "enableEntitiesModule": true,
+  "enableThreadingModule": true,
+  "memory": {
+    "enableObjectPooling": true,
+    "maxPoolSize": 256,
+    "trackGcPressure": true
+  },
+  "chunks": {
+    "enableLoadThrottling": true,
+    "maxDeferredChunkTasksPerTick": 8
+  },
+  "entities": {
+    "enableVisibilityCullingPolicy": true,
+    "distantEntityCheckIntervalTicks": 10
+  },
+  "threading": {
+    "maxBackgroundWorkers": 2
+  },
+  "diagnostics": {
+    "logStartupSummary": true,
+    "memoryReportIntervalSeconds": 300
+  }
+}

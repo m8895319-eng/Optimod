@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "optimod",
+  "version": "${version}",
+  "name": "Optimod",
+  "description": "Modular, compatibility-first performance optimization mod for Minecraft 26.3.",
+  "authors": [
+    "Optimod Team"
+  ],
+  "contact": {
+    "sources": "https://github.com/m8895319-eng/Optimod",
+    "issues": "https://github.com/m8895319-eng/Optimod/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.optimod.Optimod"
+    ],
+    "client": [
+      "com.optimod.OptimodClient"
+    ]
+  },
+  "mixins": [
+    "optimod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*",
+    "lithium": "*",
+    "ferritecore": "*",
+    "immediatelyfast": "*",
+    "krypton": "*"
+  }
+}
